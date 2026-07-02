@@ -1,0 +1,41 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 980
+  },
+  "initialWaitMs": 500,
+  "steps": [
+    {
+      "waitForSelector": ".shell",
+      "capture": true
+    },
+    {
+      "click": {
+        "selector": "[data-analyze]"
+      },
+      "waitMs": 500,
+      "capture": true
+    },
+    {
+      "click": {
+        "selector": "[data-save]"
+      },
+      "waitMs": 500,
+      "capture": true
+    },
+    {
+      "click": {
+        "selector": "[data-export-md]"
+      },
+      "waitMs": 500,
+      "capture": true
+    },
+    {
+      "click": {
+        "selector": "[data-lang]"
+      },
+      "waitMs": 500,
+      "capture": true
+    }
+  ]
+}
